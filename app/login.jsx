@@ -32,7 +32,7 @@ export default function Login() {
       {/* Login Button */}
       <TouchableOpacity
         style={styles.button}
-        onPress={() => router.replace("/dashboard")}
+        onPress={() => router.replace("/(tabs)/dashboard")}
       >
         <Text style={styles.btnText}>Login</Text>
       </TouchableOpacity>
